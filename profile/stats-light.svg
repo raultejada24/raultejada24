@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ra&#250;l Tejada Merinero&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1178, Total PRs: 50, Total Issues: 0, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1176, Total PRs: 50, Total Issues: 0, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 177.97758766260355;
+        stroke-dashoffset: 177.9272758205262;
       }
     }
   
